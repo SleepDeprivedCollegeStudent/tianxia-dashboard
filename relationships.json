@@ -92,8 +92,8 @@
     },
     {
       "name": "Mr. Peck",
-      "score": 1,
-      "notes": "A chicken who knows martial arts."
+      "score": 4,
+      "notes": "A chicken who knows martial arts. He was impressed by the Nihla resolve to protect her companions "
     },
     {
       "name": "The Hechuan Arena Gatekeeper",
@@ -129,6 +129,11 @@
       "name": "The Tunneling Bandit",
       "score": -1,
       "notes": "The Tunneling Bandit is a infamous bandit the group saw at the Rat Spire while the group watching the fights. He has the reputation break into placed by tunneling."
+    },
+    {
+      "name": "Master Bao",
+      "score": 3,
+      "notes": "A martial artist who Nihla encounted at the Ghost Arena. He helped Nihla discovered her martial prowess. He hopes to one day meet the group again."
     }
   ],
   "organizations": [
